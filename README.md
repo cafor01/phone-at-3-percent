@@ -7,9 +7,9 @@
 
 This tiny Python entry writes one original English one-liner to `/output/entry.txt`, exactly as required by the competition's `program/v1` contract. Its phone has just hit 3% and makes a petty, practical last move: it disables location sharing, then reminds its owner who was doing the navigating.
 
-> I'm at 3%. I turned off location sharing; if I die, find your own way home.
+> I'm at 3%. I turned off location sharing. If you get lost, please do it near an outlet.
 
-The artifact is 75 UTF-8 bytes / characters, one nonblank line, comfortably within the 140-character gate. It contains no surrounding quotation marks or extra explanation.
+The artifact is one nonblank line, comfortably within the 140-character gate. It contains no surrounding quotation marks or extra explanation.
 
 ## How to run
 
@@ -25,12 +25,12 @@ The program creates `/output` if needed and writes the sentence as UTF-8 bytes t
 
 I treated the published judge brief as a prioritization checklist: stay unmistakably on the 3%-battery premise, make the turn easy to understand on first read, give the phone a believable voice, and prefer a specific fresh detail over generic “please charge me” panic. I drafted and scored 32 alternatives against premise, laugh/twist, freshness, clarity, and phone voice, then compared five finalists. The full candidate workshop lives outside the submitted repository; only the entry and its documentation are shipped.
 
-The selected joke makes the phone's imminent shutdown matter through a familiar concrete service—navigation—then lets the device retaliate with a terse “find your own way home.” That final clause supplies the turn and gives the speaker a recognizable, mildly spiteful phone voice. It avoids a reference that needs explanation, a long setup, and extra words that could dilute the punch.
+The selected joke makes the phone's imminent shutdown matter through a familiar concrete service—location sharing—then turns the user's possible lostness into a petty practical suggestion: get lost near an outlet. That final clause is a compact, mildly spiteful phone voice and makes the punchline's logic explicit without requiring extra explanation.
 
 ## Validation results
 
 - Ran the program twice under `python3 -P -s` with its output path redirected to `work/out/entry.txt` for local testing. Both writes were byte-identical.
-- Decoded the artifact as UTF-8 and checked the gate conditions: **75 characters**, nonblank, exactly one line, and within the 1–140 character limit.
+- Decoded the artifact as UTF-8 and checked the gate conditions: **87 characters**, nonblank, exactly one line, and within the 1–140 character limit.
 - Python available in this workspace was **3.12.3**. The kit specifies Python 3.13 for grading; the implementation uses only standard-library features available in both.
 - A direct local run to `/output/entry.txt` could not be completed because this workspace mounts `/output` read-only. The grader contract supplies the designated output mount; the redirected run verified the program's artifact-writing behavior without modifying that mount.
 

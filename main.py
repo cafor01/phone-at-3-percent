@@ -1,7 +1,7 @@
 from pathlib import Path
 
 
-LINE = "I'm at 3%. I turned off location sharing; if I die, find your own way home."
+LINE = "I'm at 3%. I turned off location sharing. If you get lost, please do it near an outlet."
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
